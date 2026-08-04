@@ -1,4 +1,5 @@
 # ⚖️ AI-Powered Smart Contract Risk Analyzer
+[screen-capture.webm](https://github.com/user-attachments/assets/3f2daf7c-98eb-42f5-800a-690d5cbfb0c9)
 
 An AI-powered LegalTech system that analyzes smart contracts and identifies potential legal risks, missing clauses, and improvement suggestions using Artificial Intelligence, Natural Language Processing, and Explainable AI.
 
