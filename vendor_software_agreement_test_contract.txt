@@ -1,0 +1,20 @@
+SMART SERVICE AGREEMENT
+
+This agreement is between ABC Technologies and XYZ Solutions.
+
+1.  Liability Clause The service provider shall be responsible for all
+    damages, losses, and claims without any limitation.
+
+2.  Termination Clause The company may terminate this agreement at any
+    time without providing prior notice.
+
+3.  Payment Terms Payment schedules and deadlines are not clearly
+    defined in this agreement.
+
+4.  Confidentiality The parties agree to protect confidential
+    information shared during the project.
+
+5.  Dispute Resolution No dispute resolution mechanism is specified.
+
+Risk Review Request: Analyze this contract and identify legal risks,
+missing clauses, and improvement suggestions.

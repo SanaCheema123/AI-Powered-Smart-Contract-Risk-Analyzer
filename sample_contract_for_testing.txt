@@ -1,0 +1,48 @@
+VENDOR SOFTWARE SERVICES AGREEMENT
+
+This Vendor Software Services Agreement is made between Tech Solutions Inc. and Enterprise Client Ltd.
+
+1. Scope of Services
+
+The vendor will provide software development, maintenance, and technical support services.
+
+2. Liability Clause
+
+The vendor shall be responsible for all losses, damages, business interruptions, and claims arising from the use of the software without any limitation of liability.
+
+3. Termination Clause
+
+Either party may terminate this agreement at any time without prior written notice or explanation.
+
+4. Payment Terms
+
+The client will make payments according to project requirements. Payment dates, milestones, penalties, and refund conditions are not clearly specified.
+
+5. Confidentiality Clause
+
+Both parties agree to protect confidential information shared during the business relationship. However, the duration and enforcement conditions are not defined.
+
+6. Data Protection
+
+The vendor may collect and process customer information for service improvement purposes. Specific security controls and compliance requirements are not mentioned.
+
+7. Indemnification
+
+The vendor agrees to cover all damages and claims caused by the software services without any financial limitation.
+
+8. Dispute Resolution
+
+Any disputes between the parties will be discussed and resolved through mutual understanding.
+
+9. Intellectual Property
+
+Software ownership rights and licensing responsibilities are not clearly defined.
+
+Risk Analysis Request:
+
+Analyze this agreement and identify:
+- Legal risks
+- Missing clauses
+- Risk severity
+- Recommended improvements
+- AI explanation for each detected issue

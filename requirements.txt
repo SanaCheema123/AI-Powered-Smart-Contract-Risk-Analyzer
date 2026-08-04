@@ -1,0 +1,9 @@
+streamlit
+plotly
+pandas
+sentence-transformers
+transformers
+torch
+pypdf
+python-docx
+reportlab
